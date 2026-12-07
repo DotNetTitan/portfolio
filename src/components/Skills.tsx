@@ -1,8 +1,8 @@
-import { Code2, Layers, GitBranch, Cloud, Container, Sparkles, Wrench } from "lucide-react";
+import { Code2, Layers, GitBranch, Cloud, Container, Sparkles, Smartphone, Wrench } from "lucide-react";
 import { skills } from "@/data";
 
 const iconMap: Record<string, React.ElementType> = {
-  Code2, Layers, GitBranch, Cloud, Container, Sparkles, Wrench,
+  Code2, Layers, GitBranch, Cloud, Container, Sparkles, Smartphone, Wrench,
 };
 
 export default function Skills() {

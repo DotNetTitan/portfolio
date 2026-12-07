@@ -1,15 +1,14 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { Menu, X, Compass, Briefcase, Code2, Wrench, Pen, MessageCircle } from "lucide-react";
+import { Menu, X, Compass, Code2, Wrench, Pen, MessageCircle } from "lucide-react";
 import { personalInfo } from "@/data";
 import ThemeToggle from "./ThemeToggle";
 
-const sections = ["overview", "experience", "projects", "skills", "writing", "contact"] as const;
+const sections = ["overview", "projects", "skills", "writing", "contact"] as const;
 
 const sectionIcons: Record<string, React.ElementType> = {
   overview: Compass,
-  experience: Briefcase,
   projects: Code2,
   skills: Wrench,
   writing: Pen,
